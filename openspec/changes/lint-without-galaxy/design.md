@@ -36,3 +36,7 @@ changing the role.
   pinned.
 - [`OPENSPEC_ARCHIVE_TOKEN` missing] → the archive workflow falls back to `github.token`, whose PR
   does not trigger the required checks; the owner adds the secret.
+
+## Follow-ups
+
+- **Dependabot.** Weekly updates for GitHub Actions, the pip-pinned lint tools and every other supported manifest; Galaxy collections have no Dependabot ecosystem, so they stay manual (with their fallback line).
