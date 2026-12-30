@@ -11,7 +11,7 @@
 
 ## 3. Live check
 
-- [ ] 3.1 On the PR: `Ansible Lint` runs on a `yakir-ansible-role-repos` runner pod and passes
+- [x] 3.1 On the PR: `Ansible Lint` runs on a `yakir-ansible-role-repos` runner pod and passes Done: on PR #1, both runs passed on `yakir-ansible-role-repos` runner pods (e.g. `yakir-ansible-role-repos-runner-292g6`), profile `production`.
 
 ## 4. Follow-ups asked during review
 
