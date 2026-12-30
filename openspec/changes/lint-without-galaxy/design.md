@@ -39,4 +39,4 @@ changing the role.
 
 ## Follow-ups
 
-- **Dependabot.** Weekly updates for GitHub Actions, the pip-pinned lint tools and every other supported manifest; Galaxy collections have no Dependabot ecosystem, so they stay manual (with their fallback line).
+- **Dependabot.** Weekly updates for GitHub Actions and the pip-pinned lint tools (`requirements.txt`). The role uses only builtin modules, so nothing else is pinned.
